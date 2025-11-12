@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f2f2f2;
+}
+form {
+  background: white;
+  display: inline-block;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px gray;
+}
+input, textarea {
+  width: 90%;
+  margin: 5px 0;
+  padding: 8px;
+}
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+th {
+  background-color: #4CAF50;
+  color: white;
+}
